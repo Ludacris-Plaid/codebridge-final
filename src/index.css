@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 195 45% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 195 40% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 195 40% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 195 70% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 92% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 195 25% 20%;
+    --muted-foreground: 195 10% 65%;
+
+    --accent: 160 45% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 195 25% 20%;
+    --input: 195 25% 20%;
+    --ring: 195 70% 55%;
+
+    --radius: 0.75rem;
+
+    /* Custom gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(195 70% 55%), hsl(160 45% 60%));
+    --gradient-warm: linear-gradient(180deg, hsl(38 92% 60% / 0.15), hsl(38 92% 60% / 0));
+    --gradient-overlay: linear-gradient(180deg, hsl(195 70% 8% / 0.9), hsl(195 70% 8% / 0.6));
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.3);
+    --shadow-elevated: 0 10px 40px hsl(0 0% 0% / 0.5);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 195 45% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 195 40% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 195 40% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 195 70% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 92% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 195 25% 20%;
+    --muted-foreground: 195 10% 65%;
+
+    --accent: 160 45% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 195 25% 20%;
+    --input: 195 25% 20%;
+    --ring: 195 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
